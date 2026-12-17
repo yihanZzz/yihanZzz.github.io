@@ -6,4 +6,5 @@ venue_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7373178"
 date: 2026-09-02
 collection: publications
 category: Preprints
+excerpt: "Submitted"
 ---
